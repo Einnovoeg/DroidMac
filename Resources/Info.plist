@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>DroidMac</string>
+    <key>CFBundleDisplayName</key>
+    <string>DroidMac</string>
+    <key>CFBundleExecutable</key>
+    <string>DroidMac</string>
+    <key>CFBundleIdentifier</key>
+    <string>io.droidmac.app</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.utilities</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>DroidMac shares the apps you built with your iPhone and iPad on this network.</string>
+    <key>NSBonjourServices</key>
+    <array>
+        <string>_droidmac._tcp</string>
+    </array>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <!--
+      Alternate, not Default: Mac.apk claims .apk as the system handler. DroidMac
+      still accepts drops and Open With without taking that association away.
+    -->
+    <key>CFBundleDocumentTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeName</key>
+            <string>Android Application Package</string>
+            <key>CFBundleTypeRole</key>
+            <string>Viewer</string>
+            <key>LSHandlerRank</key>
+            <string>Alternate</string>
+            <key>CFBundleTypeExtensions</key>
+            <array>
+                <string>apk</string>
+                <string>apkm</string>
+                <string>xapk</string>
+                <string>apks</string>
+                <string>apkx</string>
+            </array>
+        </dict>
+    </array>
+</dict>
+</plist>

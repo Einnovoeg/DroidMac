@@ -1,0 +1,31 @@
+# macOS and editor metadata
+.DS_Store
+*.swp
+*.xcuserstate
+xcuserdata/
+
+# SwiftPM and Xcode build products
+.build/
+build/
+iOS/build/
+iOS/DroidMacE2E.xcodeproj/
+DerivedData/
+*.xcresult
+
+# Local tools, logs, and generated project state
+.freebuff/
+.work/
+*.log
+
+# Local-only verification files. These are used on a development machine but
+# are not part of the published application, per the project's publishing rules.
+e2e.sh
+iOS/project.e2e.yml
+iOS/Harness/
+iOS/UITests/
+
+# Local agent/session notes must never be published
+AGENTS.md
+SESSIONS.md
+session*.md
+sessions*.md
